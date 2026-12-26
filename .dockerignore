@@ -6,3 +6,4 @@ models
 .env.local
 *.ehpk
 .DS_Store
+tools

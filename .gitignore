@@ -7,3 +7,7 @@ dist/
 models/
 
 .claude/
+
+# Voice test: programs, models and private recordings stay local
+tools/voice-test/work/
+__pycache__/

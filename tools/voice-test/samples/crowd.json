@@ -1,0 +1,103 @@
+{
+ "target": "partner",
+ "turns": [
+  {
+   "speaker": "partner",
+   "language": "de",
+   "start": 0.5,
+   "end": 4.68,
+   "text": "Guten Tag, schön, dass Sie da sind. Haben Sie gut hergefunden?"
+  },
+  {
+   "speaker": "me",
+   "language": "ru",
+   "start": 6.0,
+   "end": 9.66,
+   "text": "Здравствуйте! Да, спасибо, всё было просто."
+  },
+  {
+   "speaker": "english",
+   "language": "en",
+   "start": 10.5,
+   "end": 13.55,
+   "text": "Excuse me, do you know where the coffee bar is?"
+  },
+  {
+   "speaker": "partner",
+   "language": "de",
+   "start": 14.5,
+   "end": 18.95,
+   "text": "Unser Stand ist heute sehr voll, aber wir finden bestimmt einen ruhigen Platz."
+  },
+  {
+   "speaker": "turkish",
+   "language": "tr",
+   "start": 20.5,
+   "end": 24.45,
+   "text": "Toplantı saat üçte başlıyor, lütfen geç kalmayın."
+  },
+  {
+   "speaker": "partner",
+   "language": "de",
+   "start": 25.5,
+   "end": 29.81,
+   "text": "Der Liefertermin ist der fünfzehnte Januar, und der Preis bleibt gleich."
+  },
+  {
+   "speaker": "partner",
+   "language": "de",
+   "start": 31.5,
+   "end": 35.19,
+   "text": "Wenn Sie möchten, schicke ich Ihnen das Angebot noch heute Abend."
+  },
+  {
+   "speaker": "english",
+   "language": "en",
+   "start": 33.0,
+   "end": 35.63,
+   "text": "We should book the train tickets before they sell out."
+  },
+  {
+   "speaker": "partner",
+   "language": "de",
+   "start": 38.5,
+   "end": 42.01,
+   "text": "Die Garantie gilt zwei Jahre und umfasst alle Ersatzteile."
+  },
+  {
+   "speaker": "turkish",
+   "language": "tr",
+   "start": 40.0,
+   "end": 43.18,
+   "text": "Akşam yemeği için güzel bir lokanta biliyorum."
+  },
+  {
+   "speaker": "german2",
+   "language": "de",
+   "start": 45.5,
+   "end": 47.69,
+   "text": "Hast du die Schlüssel für das Auto gesehen?"
+  },
+  {
+   "speaker": "partner",
+   "language": "de",
+   "start": 49.5,
+   "end": 52.79,
+   "text": "Rufen Sie mich einfach an, wenn Sie noch Fragen haben."
+  },
+  {
+   "speaker": "german2",
+   "language": "de",
+   "start": 54.5,
+   "end": 57.21,
+   "text": "Ich glaube, sie liegen im Büro auf dem Tisch."
+  },
+  {
+   "speaker": "partner",
+   "language": "de",
+   "start": 59.0,
+   "end": 62.06,
+   "text": "Vielen Dank für das Gespräch und eine gute Heimreise."
+  }
+ ]
+}
